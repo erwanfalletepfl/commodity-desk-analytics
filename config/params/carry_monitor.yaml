@@ -1,0 +1,44 @@
+# Defaults for carry_monitor (validated by CarryMonitorParams).
+# Adding a pair = add an entry below (tickers must exist in config/tickers.json); the page
+# picks it up on restart with no code change.
+#
+# ⚠ storage_per_month is an ASSUMPTION in the pair's native unit per month. CBOT grains use
+# the spec default (5 c/bu/month); every other value is a PLACEHOLDER to confirm with the desk.
+
+snapshot_pair: Brent CO1/CO6
+pays_to_store_pct: 80.0
+inverted_pct: 0.0
+financing_spread_pct: 0.0      # ⚠
+myr_rate_fallback_pct: 3.0     # ⚠ only where KLIB3M has no print
+eur_rate_fallback_pct: 2.0     # ⚠ only where ESTRON Index has no print
+
+pairs:
+  # --- grains (CBOT): COMB with COMB for M1/M2; 3rd month only exists as plain generic
+  - {name: Corn C1/C2,        near: C 1 COMB Comdty,  far: C 2 COMB Comdty,  calendar: corn,        n_near: 1, n_far: 2, unit: USc/bu,    storage_per_month: 5.0}
+  - {name: Corn C2/C3,        near: C 2 COMB Comdty,  far: C 3 Comdty,       calendar: corn,        n_near: 2, n_far: 3, unit: USc/bu,    storage_per_month: 5.0}
+  - {name: Soybeans S1/S2,    near: S 1 COMB Comdty,  far: S 2 COMB Comdty,  calendar: soybeans,    n_near: 1, n_far: 2, unit: USc/bu,    storage_per_month: 5.0}
+  - {name: Soybeans S2/S3,    near: S 2 COMB Comdty,  far: S 3 COMB Comdty,  calendar: soybeans,    n_near: 2, n_far: 3, unit: USc/bu,    storage_per_month: 5.0}
+  - {name: SRW wheat W1/W2,   near: W 1 COMB Comdty,  far: W 2 COMB Comdty,  calendar: srw_wheat,   n_near: 1, n_far: 2, unit: USc/bu,    storage_per_month: 5.0}
+  - {name: SRW wheat W2/W3,   near: W 2 COMB Comdty,  far: W 3 Comdty,       calendar: srw_wheat,   n_near: 2, n_far: 3, unit: USc/bu,    storage_per_month: 5.0}
+  - {name: HRW wheat KW1/KW2, near: KW1 COMB Comdty,  far: KW2 COMB Comdty,  calendar: hrw_wheat,   n_near: 1, n_far: 2, unit: USc/bu,    storage_per_month: 5.0}
+  - {name: HRW wheat KW2/KW3, near: KW2 COMB Comdty,  far: KW3 Comdty,       calendar: hrw_wheat,   n_near: 2, n_far: 3, unit: USc/bu,    storage_per_month: 5.0}
+  # --- softs (placeholders: ~3 USD/t/month warehouse + handling)
+  - {name: Sugar SB1/SB2,     near: SB1 Comdty,       far: SB2 Comdty,       calendar: sugar11,     n_near: 1, n_far: 2, unit: USc/lb,    storage_per_month: 0.14}
+  - {name: Sugar SB2/SB3,     near: SB2 Comdty,       far: SB3 Comdty,       calendar: sugar11,     n_near: 2, n_far: 3, unit: USc/lb,    storage_per_month: 0.14}
+  - {name: Cotton CT1/CT2,    near: CT1 Comdty,       far: CT2 Comdty,       calendar: cotton,      n_near: 1, n_far: 2, unit: USc/lb,    storage_per_month: 0.6}
+  - {name: Arabica KC1/KC2,   near: KC1 Comdty,       far: KC2 Comdty,       calendar: arabica,     n_near: 1, n_far: 2, unit: USc/lb,    storage_per_month: 0.5}
+  - {name: Arabica KC2/KC3,   near: KC2 Comdty,       far: KC3 Comdty,       calendar: arabica,     n_near: 2, n_far: 3, unit: USc/lb,    storage_per_month: 0.5}
+  - {name: Robusta DF1/DF2,   near: DF1 Comdty,       far: DF2 Comdty,       calendar: robusta,     n_near: 1, n_far: 2, unit: USD/t,     storage_per_month: 5.0}
+  - {name: Robusta DF2/DF3,   near: DF2 Comdty,       far: DF3 Comdty,       calendar: robusta,     n_near: 2, n_far: 3, unit: USD/t,     storage_per_month: 5.0}
+  - {name: Palm KO1/KO2,      near: KO1 Comdty,       far: KO2 Comdty,       calendar: palm,        n_near: 1, n_far: 2, unit: MYR/t,     storage_per_month: 15.0, financing: myr_klibor}
+  - {name: Palm KO2/KO3,      near: KO2 Comdty,       far: KO3 Comdty,       calendar: palm,        n_near: 2, n_far: 3, unit: MYR/t,     storage_per_month: 15.0, financing: myr_klibor}
+  # --- energy (placeholders: onshore tank / gas storage costs)
+  - {name: Brent CO1/CO6,     near: CO1 Comdty,       far: CO6 Comdty,       calendar: brent,       n_near: 1, n_far: 6, unit: USD/bbl,   storage_per_month: 0.5}
+  - {name: Brent CO6/CO12,    near: CO6 Comdty,       far: CO12 Comdty,      calendar: brent,       n_near: 6, n_far: 12, unit: USD/bbl,  storage_per_month: 0.5}
+  - {name: WTI CL1/CL3,       near: CL1 Comdty,       far: CL3 Comdty,       calendar: wti,         n_near: 1, n_far: 3, unit: USD/bbl,   storage_per_month: 0.4}
+  - {name: WTI CL5/CL12,      near: CL5 Comdty,       far: CL12 Comdty,      calendar: wti,         n_near: 5, n_far: 12, unit: USD/bbl,  storage_per_month: 0.4}
+  - {name: ULSD HO1/HO2,      near: HO1 Comdty,       far: HO2 Comdty,       calendar: heating_oil, n_near: 1, n_far: 2, unit: USc/gal,   storage_per_month: 1.5}
+  - {name: RBOB XB1/XB2,      near: XB1 Comdty,       far: XB2 Comdty,       calendar: rbob,        n_near: 1, n_far: 2, unit: USc/gal,   storage_per_month: 1.5}
+  - {name: Gasoil QS1/QS2,    near: QS1 Comdty,       far: QS2 Comdty,       calendar: gasoil,      n_near: 1, n_far: 2, unit: USD/t,     storage_per_month: 5.0}
+  - {name: Henry Hub NG1/NG2, near: NG1 Comdty,       far: NG2 Comdty,       calendar: henry_hub,   n_near: 1, n_far: 2, unit: USD/MMBtu, storage_per_month: 0.05}
+  - {name: TTF TZT1/TZT2,     near: TZT1 Comdty,      far: TZT2 Comdty,      calendar: ttf,         n_near: 1, n_far: 2, unit: EUR/MWh,   storage_per_month: 0.2, financing: eur_estr}

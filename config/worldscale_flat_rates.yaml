@@ -1,0 +1,10 @@
+# USER INPUT: Worldscale flat rates (USD/t at WS100) by year and route.
+# Published annually by the Worldscale Association; they are NOT in the data and are never
+# guessed or extrapolated. Years missing here -> TC2/TC14 are shown in WS points only and the
+# USD/t arb lines are hidden for those years.
+#
+# Format:
+# 2025:
+#   TC2: 00.00    # Rotterdam -> New York
+#   TC14: 00.00   # Houston -> Amsterdam
+{}

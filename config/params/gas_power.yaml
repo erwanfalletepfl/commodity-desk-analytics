@@ -1,0 +1,9 @@
+# Defaults for gas_power (validated by GasPowerParams). ⚠ = assumption.
+snapshot_metric: variable_netback
+hh_multiplier: 1.15
+tolling_usd_mmbtu: 2.75   # ⚠ sunk
+shipping_usd_mmbtu: 1.2   # ⚠
+regas_usd_mmbtu: 0.4      # ⚠
+coal_eff: 0.38            # ⚠
+gas_eff: 0.55             # ⚠
+api2_mwh_per_t: 6.978

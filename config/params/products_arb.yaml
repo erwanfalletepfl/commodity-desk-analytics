@@ -1,0 +1,7 @@
+# Defaults for products_arb (validated by ProductsArbParams). ⚠ = assumption.
+# Worldscale flat rates live in config/worldscale_flat_rates.yaml (user input).
+snapshot_metric: gasoil_crack
+bbl_per_t_gasoil: 7.45
+bbl_per_t_gasoline: 8.45
+bbl_per_t_fuel_oil: 6.35
+nyh_usgc_ulsd_diff_c_gal: 5.0   # ⚠

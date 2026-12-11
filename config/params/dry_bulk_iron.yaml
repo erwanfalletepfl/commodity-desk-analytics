@@ -1,0 +1,2 @@
+# Defaults for dry_bulk_iron (validated by DryBulkIronParams). No assumption parameters.
+snapshot_metric: c3_c5_spread

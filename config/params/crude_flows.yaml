@@ -1,0 +1,14 @@
+# Defaults for crude_flows (validated by CrudeFlowsParams). ⚠ = assumption, see the page.
+snapshot_metric: floating_storage_margin
+cushing_houston_diff: 1.0        # ⚠ only where WTI Houston vs Cushing Index has no print
+bbl_per_t_wti: 7.6
+bbl_per_t_dubai: 7.3
+bbl_per_t_brent: 7.5
+quality_adj_wti_vs_dubai: 0.0    # ⚠
+cargo_t: 270000
+cargo_bbl: 2000000
+voyage_days: 45                  # ⚠
+bunker_t_per_day: 55             # ⚠
+port_costs: 300000               # ⚠
+financing_spread_pct: 2.0        # ⚠
+insurance_usd_bbl_month: 0.05    # ⚠

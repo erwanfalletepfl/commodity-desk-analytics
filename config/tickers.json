@@ -1,0 +1,1010 @@
+{
+  "AC1 Comdty": {
+    "csv_file": "AC1_Comdty.csv",
+    "description": "Generic 1st DCE (Dalian) Yellow Corn future.",
+    "unit": "CNY/MT",
+    "price_type": "Last Price",
+    "num_rows": 5313
+  },
+  "AE1 COMB Comdty": {
+    "csv_file": "AE1_COMB_Comdty.csv",
+    "description": "Generic 1st DCE (Dalian) Soybean Meal future (COMB).",
+    "unit": "CNY/MT",
+    "price_type": "Last Price",
+    "num_rows": 6309
+  },
+  "AE1 Comdty": {
+    "csv_file": "AE1_Comdty.csv",
+    "description": "DCE (Dalian) No.2 Soybean Meal / Soybean Meal Future. Effective May 8th 2015, night trading hour changed from 21:00-2:30 to 21:00-23:30.",
+    "unit": "CNY/MT",
+    "price_type": "Last Price",
+    "num_rows": 6306
+  },
+  "AK1 COMB Comdty": {
+    "csv_file": "AK1_COMB_Comdty.csv",
+    "description": "Generic 1st DCE (Dalian) No.1 Soybean future (COMB).",
+    "unit": "CNY/MT",
+    "price_type": "Last Price",
+    "num_rows": 5799
+  },
+  "BCTI Baltic Exchange Clean Tanker Index": {
+    "csv_file": "BCTI_Baltic_Exchange_Clean_Tanker_Index.csv",
+    "description": "Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 6992
+  },
+  "BDI Baltic Exchange Dry Index": {
+    "csv_file": "BDI_Baltic_Exchange_Dry_Index.csv",
+    "description": "The contributing timecharter averages to the BDI are as follows: 40% Capesize {BCI14TC Index DES<GO>}, 30% Panamax {BPRATCR Index DES<GO>}, 30% Supramax {BSI58TC Index DES<GO>}. The index was first published on January 4 1985 at 1000 points. Last trading day: Christmas Eve. Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 9017
+  },
+  "BDIY Index": {
+    "csv_file": "BDIY_Index.csv",
+    "description": "Baltic Exchange Dry Index (BDI). Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 6496
+  },
+  "BDTI Baltic Exchange Dirty Tanker Index": {
+    "csv_file": "BDTI_Baltic_Exchange_Dirty_Tanker_Index.csv",
+    "description": "The Baltic Dirty Tanker Index is made up from 12 routes taken from the Baltic International Tanker Routes. Rate assessments are quoted in Worldscale rates. Introduced in 2001. See BAXC <GO> for routes. Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 6988
+  },
+  "BHSI Index": {
+    "csv_file": "BHSI_Index.csv",
+    "description": "Baltic Exchange Handysize Index. Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 4929
+  },
+  "BIDY Index": {
+    "csv_file": "BIDY_Index.csv",
+    "description": "Baltic Exchange Dirty Tanker Index (BDTI). Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 6481
+  },
+  "BITY Index": {
+    "csv_file": "BITY_Index.csv",
+    "description": "Baltic Exchange Clean Tanker Index (BCTI). Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 6485
+  },
+  "BO1 COMB Comdty": {
+    "csv_file": "BO1_COMB_Comdty.csv",
+    "description": "Generic 1st CBOT Soybean Oil future (COMB). Contract of 60,000 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 6584
+  },
+  "BO1 Comdty": {
+    "csv_file": "BO1_Comdty.csv",
+    "description": "Generic 1st CBOT Soybean Oil future. Contract of 60,000 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 9119
+  },
+  "BPI Baltic Exchange Panamax Index": {
+    "csv_file": "BPI_Baltic_Exchange_Panamax_Index.csv",
+    "description": "The Baltic Panamax Index. The Baltic Panamax index consists of P1A, P2A, P3A and P4 time charter routes, each having 25% weighting. This dry bulk shipping index was first published on 21 December 1998. Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 6891
+  },
+  "BPIY Index": {
+    "csv_file": "BPIY_Index.csv",
+    "description": "Baltic Exchange Panamax Index. Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 6491
+  },
+  "BSI Index": {
+    "csv_file": "BSI_Index.csv",
+    "description": "Baltic Exchange Supramax Index. Index units measured in: Points",
+    "unit": "Points",
+    "price_type": "Last Price",
+    "num_rows": 2936
+  },
+  "C 1 COMB Comdty": {
+    "csv_file": "C_1_COMB_Comdty.csv",
+    "description": "Generic 1st CBOT Corn future (COMB). Contract of 5,000 bushels, US No.2 Yellow.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6584
+  },
+  "C 1 Comdty": {
+    "csv_file": "C_1_Comdty.csv",
+    "description": "Generic 1st CBOT Corn future. Contract of 5,000 bushels, US No.2 Yellow Corn.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 9115
+  },
+  "C 2 COMB Comdty": {
+    "csv_file": "C_2_COMB_Comdty.csv",
+    "description": "Generic 2nd CBOT Corn future (COMB). Contract of 5,000 bushels, US No.2 Yellow.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6584
+  },
+  "C5 FFA USD/MT M0 Index": {
+    "csv_file": "C5_FFA_USDMT_M0_Index.csv",
+    "description": "Capesize C5 FFA swaps 160,000 mt West Australia to Qingdao. Prices are quoted in USD/metric tonne.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 3098
+  },
+  "C5 FFA USD/MT M1 Index": {
+    "csv_file": "C5_FFA_USDMT_M1_Index.csv",
+    "description": "Capesize C5 FFA swaps 160,000 mt West Australia to Qingdao. Prices are quoted in USD/metric tonne.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 3130
+  },
+  "C5TCM1 GFII Index": {
+    "csv_file": "C5TCM1_GFII_Index.csv",
+    "description": "Capesize 5TC (5 time charter routes average) FFA, 1st month, GFI assessment.",
+    "unit": "USD/day",
+    "price_type": "Last Price",
+    "num_rows": 266
+  },
+  "CA1 Comdty": {
+    "csv_file": "CA1_Comdty.csv",
+    "description": "Generic 1st Euronext (MATIF) Milling Wheat No.2 future. Contract of 50 metric tons.",
+    "unit": "EUR/MT",
+    "price_type": "Last Price",
+    "num_rows": 6683
+  },
+  "CC1 Comdty": {
+    "csv_file": "CC1_Comdty.csv",
+    "description": "Generic 1st ICE US Cocoa future. World benchmark, contract of 10 metric tonnes.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 9188
+  },
+  "CL1 COMB Comdty": {
+    "csv_file": "CL1_COMB_Comdty.csv",
+    "description": "Generic 1st NYMEX WTI Crude Oil future (COMB = combined/electronic + pit). Contract of 1,000 barrels.",
+    "unit": "USD/bbl.",
+    "price_type": "Last Price",
+    "num_rows": 9131
+  },
+  "CL1 Comdty": {
+    "csv_file": "CL1_Comdty.csv",
+    "description": "Generic 1st NYMEX WTI Crude Oil future. Contract of 1,000 barrels, delivery Cushing, Oklahoma.",
+    "unit": "USD/bbl.",
+    "price_type": "Last Price",
+    "num_rows": 9049
+  },
+  "CO1 Comdty": {
+    "csv_file": "CO1_Comdty.csv",
+    "description": "Generic 1st ICE Brent Crude Oil future. Contract of 1,000 barrels.",
+    "unit": "USD/bbl.",
+    "price_type": "Last Price",
+    "num_rows": 9395
+  },
+  "CO6 Comdty": {
+    "csv_file": "CO6_Comdty.csv",
+    "description": "Generic 6th ICE Brent Crude Oil future.",
+    "unit": "USD/bbl.",
+    "price_type": "Last Price",
+    "num_rows": 9380
+  },
+  "CPC3BOM SSYF Index": {
+    "csv_file": "CPC3BOM_SSYF_Index.csv",
+    "description": "Capesize C3 (Tubarao - Qingdao) FFA, balance-of-month, SSY Futures assessment.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 4918
+  },
+  "CT1 Comdty": {
+    "csv_file": "CT1_Comdty.csv",
+    "description": "Generic 1st ICE US Cotton No.2 future. Contract of 50,000 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 6632
+  },
+  "CT2 Comdty": {
+    "csv_file": "CT2_Comdty.csv",
+    "description": "Generic 2nd ICE US Cotton No.2 future. Contract of 50,000 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 6641
+  },
+  "CT3 Comdty": {
+    "csv_file": "CT3_Comdty.csv",
+    "description": "Generic 3rd ICE US Cotton No.2 future. Contract of 50,000 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 6641
+  },
+  "DF1 Comdty": {
+    "csv_file": "DF1_Comdty.csv",
+    "description": "ICE Robusta Coffee Futures (Generic 1st)",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 4815
+  },
+  "DF2 Comdty": {
+    "csv_file": "DF2_Comdty.csv",
+    "description": "ICE Robusta Coffee Futures (Generic 2nd)",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 4817
+  },
+  "DL1 COMB Comdty": {
+    "csv_file": "DL1_COMB_Comdty.csv",
+    "description": "Generic 1st CBOT Denatured Fuel Ethanol future (COMB). Contract of 29,000 gallons.",
+    "unit": "USD/gal.",
+    "price_type": "Last Price",
+    "num_rows": 5005
+  },
+  "ESTRON Index": {
+    "csv_file": "ESTRON_Index.csv",
+    "description": "Euro Short-Term Rate (EUR STR / ESTR), overnight.",
+    "unit": "%",
+    "price_type": "Last Price",
+    "num_rows": 1789
+  },
+  "EUR USD": {
+    "csv_file": "EUR_USD.csv",
+    "description": "Euro / US Dollar spot exchange rate",
+    "unit": "USD/EUR",
+    "price_type": "Last Price",
+    "num_rows": 11853
+  },
+  "EURUSD BGN Curncy": {
+    "csv_file": "EURUSD_BGN_Curncy.csv",
+    "description": "Euro / US Dollar spot exchange rate (BGN pricing source). Price = USD per 1 EUR.",
+    "unit": "USD/EUR",
+    "price_type": "Last Price",
+    "num_rows": 6785
+  },
+  "EURUSD Curncy": {
+    "csv_file": "EURUSD_Curncy.csv",
+    "description": "Euro / US Dollar spot exchange rate. Price = USD per 1 EUR.",
+    "unit": "USD/EUR",
+    "price_type": "Last Price",
+    "num_rows": 9324
+  },
+  "GX Very Low Sulphur Fuel Oil Bunker Singapore (SGSIN) Singapore 1800 Prompt": {
+    "csv_file": "GX_Very_Low_Sulphur_Fuel_Oil_Bunker_Singapore_SGSIN_Singapore_1800_Prompt.csv",
+    "description": "VLSFO (Very Low Sulphur Fuel Oil) Bunker Singapore Prompt Spot Price",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 4485
+  },
+  "HO1 COMB Comdty": {
+    "csv_file": "HO1_COMB_Comdty.csv",
+    "description": "Generic 1st NYMEX ULSD / NY Harbor Heating Oil future (COMB = combined). Contract of 42,000 gallons.",
+    "unit": "USd/gal.",
+    "price_type": "Last Price",
+    "num_rows": 9127
+  },
+  "HO1 Comdty": {
+    "csv_file": "HO1_Comdty.csv",
+    "description": "Generic 1st NYMEX ULSD / NY Harbor Heating Oil future. Contract of 42,000 gallons.",
+    "unit": "USd/gal.",
+    "price_type": "Last Price",
+    "num_rows": 9093
+  },
+  "IJ1 Comdty": {
+    "csv_file": "IJ1_Comdty.csv",
+    "description": "Generic 1st Euronext (MATIF) Rapeseed future. Contract of 50 metric tons.",
+    "unit": "EUR/MT",
+    "price_type": "Last Price",
+    "num_rows": 6675
+  },
+  "KC1 Comdty": {
+    "csv_file": "KC1_Comdty.csv",
+    "description": "Generic 1st ICE US Coffee 'C' future (washed Arabica). Contract of 37,500 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 9190
+  },
+  "KC2 Comdty": {
+    "csv_file": "KC2_Comdty.csv",
+    "description": "Generic 2nd ICE US Coffee 'C' future (washed Arabica). Contract of 37,500 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 9157
+  },
+  "KO1 Comdty": {
+    "csv_file": "KO1_Comdty.csv",
+    "description": "Bursa Malaysia Crude Palm Oil (CPO) Futures Contract",
+    "unit": "MYR/MT",
+    "price_type": "Last Price",
+    "num_rows": 7776
+  },
+  "KO2 Comdty": {
+    "csv_file": "KO2_Comdty.csv",
+    "description": "Generic 2nd Bursa Malaysia Crude Palm Oil (CPO) future.",
+    "unit": "MYR/MT",
+    "price_type": "Last Price",
+    "num_rows": 6427
+  },
+  "KO3 Comdty": {
+    "csv_file": "KO3_Comdty.csv",
+    "description": "Generic 3rd Bursa Malaysia Crude Palm Oil (CPO) future.",
+    "unit": "MYR/MT",
+    "price_type": "Last Price",
+    "num_rows": 6425
+  },
+  "KW1 COMB Comdty": {
+    "csv_file": "KW1_COMB_Comdty.csv",
+    "description": "Generic 1st KC HRW (Hard Red Winter) Wheat future, CBOT/CME (COMB). Contract of 5,000 bushels.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6583
+  },
+  "KW1 Comdty": {
+    "csv_file": "KW1_Comdty.csv",
+    "description": "Generic 1st KC HRW (Hard Red Winter) Wheat future, CBOT/CME (formerly KCBT). Contract of 5,000 bushels.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 9102
+  },
+  "KW2 COMB Comdty": {
+    "csv_file": "KW2_COMB_Comdty.csv",
+    "description": "Generic 2nd KC HRW (Hard Red Winter) Wheat future, CBOT/CME (COMB). Contract of 5,000 bushels.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6582
+  },
+  "MO1 Comdty": {
+    "csv_file": "MO1_Comdty.csv",
+    "description": "ICE EUA Carbon Emissions futures, Unit of trading: One lot of 1000 Emission Allowances. Each Emission Allowance being an entitlement to emit one tonne of carbon dioxide equivalent gas.",
+    "unit": "EUR/MT",
+    "price_type": "Last Price",
+    "num_rows": 5535
+  },
+  "MW1 Comdty": {
+    "csv_file": "MW1_Comdty.csv",
+    "description": "Generic 1st MGEX Hard Red Spring Wheat future. Contract of 5,000 bushels.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6311
+  },
+  "Middle East Dubai Crude FOB Fateh Cargo Spot": {
+    "csv_file": "Middle_East_Dubai_Crude_FOB_Fateh_Cargo_Spot.csv",
+    "description": "Platts Dubai Crude Oil FOB Fateh Spot Price",
+    "unit": "USD/bbl.",
+    "price_type": "Last Price",
+    "num_rows": 9196
+  },
+  "NG1 COMB Comdty": {
+    "csv_file": "NG1_COMB_Comdty.csv",
+    "description": "Generic 1st NYMEX Henry Hub Natural Gas future (COMB). Contract of 10,000 MMBtu.",
+    "unit": "USD/MMBtu",
+    "price_type": "Last Price",
+    "num_rows": 6574
+  },
+  "NG1 Comdty": {
+    "csv_file": "NG1_Comdty.csv",
+    "description": "Generic 1st NYMEX Henry Hub Natural Gas future. Contract of 10,000 MMBtu, physical delivery Henry Hub, Louisiana.",
+    "unit": "USD/MMBtu",
+    "price_type": "Last Price",
+    "num_rows": 9099
+  },
+  "OQA1 Comdty": {
+    "csv_file": "OQA1_Comdty.csv",
+    "description": "DME Oman Crude Oil Future Contract",
+    "unit": "USD/bbl.",
+    "price_type": "Last Price",
+    "num_rows": 4956
+  },
+  "P8 FFA 66kt Santos to Qingdao M0": {
+    "csv_file": "P8_FFA_66kt_Santos_to_Qingdao_M0.csv",
+    "description": "Baltic Panamax P8 Forward Freight Agreement (66 000 mt grains, Santos - Qingdao)",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 878
+  },
+  "PAL1 COMB Comdty": {
+    "csv_file": "PAL1_COMB_Comdty.csv",
+    "description": "Generic 1st DCE (Dalian) RBD Palm Olein future (COMB).",
+    "unit": "CNY/MT",
+    "price_type": "Last Price",
+    "num_rows": 4586
+  },
+  "QC1 Comdty": {
+    "csv_file": "QC1_Comdty.csv",
+    "description": "ICE London Cocoa Futures (Generic 1st)",
+    "unit": "GBP/MT",
+    "price_type": "Last Price",
+    "num_rows": 9274
+  },
+  "QS1 Comdty": {
+    "csv_file": "QS1_Comdty.csv",
+    "description": "Generic 1st ICE Gasoil (Low Sulphur Gasoil) future. Contract of 100 metric tonnes.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 9527
+  },
+  "QW1 Comdty": {
+    "csv_file": "QW1_Comdty.csv",
+    "description": "ICE London White Sugar Futures (Generic 1st)",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 9273
+  },
+  "RR1 COMB Comdty": {
+    "csv_file": "RR1_COMB_Comdty.csv",
+    "description": "Generic 1st CBOT Rough Rice future (COMB). Contract of 2,000 hundredweight.",
+    "unit": "USD/cwt",
+    "price_type": "Last Price",
+    "num_rows": 6582
+  },
+  "RS1 Comdty": {
+    "csv_file": "RS1_Comdty.csv",
+    "description": "Generic 1st ICE Canola future. Contract of 20 metric tons.",
+    "unit": "CAD/MT",
+    "price_type": "Last Price",
+    "num_rows": 6606
+  },
+  "S 1 COMB Comdty": {
+    "csv_file": "S_1_COMB_Comdty.csv",
+    "description": "Generic 1st CBOT Soybean future (COMB). Contract of 5,000 bushels, US No.1 Yellow.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6583
+  },
+  "S 1 Comdty": {
+    "csv_file": "S_1_Comdty.csv",
+    "description": "Generic 1st CBOT Soybean future. Contract of 5,000 bushels, US No.1 Soybeans.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 9118
+  },
+  "S 2 COMB Comdty": {
+    "csv_file": "S_2_COMB_Comdty.csv",
+    "description": "Generic 2nd CBOT Soybean future (COMB). Contract of 5,000 bushels, US No.1 Yellow.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6584
+  },
+  "S 3 COMB Comdty": {
+    "csv_file": "S_3_COMB_Comdty.csv",
+    "description": "Generic 3rd CBOT Soybean future (COMB). Contract of 5,000 bushels, US No.1 Yellow.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6584
+  },
+  "SA1 Comdty": {
+    "csv_file": "SA1_Comdty.csv",
+    "description": "UK Natural Gas Futures (Seasonal)",
+    "unit": "GBp/therm",
+    "price_type": "Last Price",
+    "num_rows": 5722
+  },
+  "SB1 Comdty": {
+    "csv_file": "SB1_Comdty.csv",
+    "description": "Generic 1st ICE US Sugar No.11 future (raw cane sugar, FOB). Contract of 112,000 lbs (50 long tons).",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 9191
+  },
+  "SB2 Comdty": {
+    "csv_file": "SB2_Comdty.csv",
+    "description": "Generic 2nd ICE US Sugar No.11 future (raw cane sugar, FOB). Contract of 112,000 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 6625
+  },
+  "SB3 Comdty": {
+    "csv_file": "SB3_Comdty.csv",
+    "description": "Generic 3rd ICE US Sugar No.11 future (raw cane sugar, FOB). Contract of 112,000 lbs.",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 6626
+  },
+  "SFR1 COMB Comdty": {
+    "csv_file": "SFR1_COMB_Comdty.csv",
+    "description": "Generic 1st CME 3-Month SOFR future (COMB). Quoted as 100 minus the implied rate.",
+    "unit": "Price (100 - rate)",
+    "price_type": "Last Price",
+    "num_rows": 2125
+  },
+  "SGX Baltic C3 Futures FSP Index": {
+    "csv_file": "SGX_Baltic_C3_Futures_FSP_Index.csv",
+    "description": "SGX Baltic Capesize C3 (Tubarao - Qingdao) Forward Freight Agreement",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 64
+  },
+  "SGX Capesize C3 F Aug26": {
+    "csv_file": "SGX_Capesize_C3_F_Aug26.csv",
+    "description": "SGX Baltic Capesize C3 Forward Freight Agreement, August 2026 maturity",
+    "unit": "USD/MT",
+    "price_type": "Mid Price",
+    "num_rows": 154
+  },
+  "SGX Capesize TC 5 FSP Index": {
+    "csv_file": "SGX_Capesize_TC_5_FSP_Index.csv",
+    "description": "SGX Baltic Capesize 5 Time Charter (5TC) average routes Forward Freight Agreement",
+    "unit": "USD/day",
+    "price_type": "Last Price",
+    "num_rows": 66
+  },
+  "SGX IODEX (61%) Iron Ore Futures": {
+    "csv_file": "SGX_IODEX_61_Iron_Ore_Futures.csv",
+    "description": "SGX TSI Iron Ore CFR China Index Futures",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 937
+  },
+  "SGX MB IronOre 65 Sep26 Comdty": {
+    "csv_file": "SGX_MB_IronOre_65_Sep26_Comdty.csv",
+    "description": "MFSU6 COMB Comdty",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 674
+  },
+  "SH1 COMB Comdty": {
+    "csv_file": "SH1_COMB_Comdty.csv",
+    "description": "Generic 1st DCE (Dalian) Soybean Oil future (COMB).",
+    "unit": "CNY/MT",
+    "price_type": "Last Price",
+    "num_rows": 5031
+  },
+  "SH1 Comdty": {
+    "csv_file": "SH1_Comdty.csv",
+    "description": "DCE Crude Soybean Oil Future Contract Effective May 8th 2015, Night trading hour was changed from 21:00 - 2:30 to 21:00 - 23:30.",
+    "unit": "CNY/MT",
+    "price_type": "Last Price",
+    "num_rows": 4998
+  },
+  "SM1 COMB Comdty": {
+    "csv_file": "SM1_COMB_Comdty.csv",
+    "description": "Generic 1st CBOT Soybean Meal future (COMB). Contract of 100 short tons.",
+    "unit": "USD/short ton",
+    "price_type": "Last Price",
+    "num_rows": 6584
+  },
+  "SM1 Comdty": {
+    "csv_file": "SM1_Comdty.csv",
+    "description": "Generic 1st CBOT Soybean Meal future. Contract of 100 short tons, min 48% protein.",
+    "unit": "USD/short ton",
+    "price_type": "Last Price",
+    "num_rows": 9118
+  },
+  "SOFRRATE Index": {
+    "csv_file": "SOFRRATE_Index.csv",
+    "description": "Secured Overnight Financing Rate (SOFR)",
+    "unit": "%",
+    "price_type": "Last Price",
+    "num_rows": 2119
+  },
+  "SSARON Index": {
+    "csv_file": "SSARON_Index.csv",
+    "description": "Swiss Average Rate Overnight (SARON).",
+    "unit": "%",
+    "price_type": "Last Price",
+    "num_rows": 6557
+  },
+  "TC14 FFA 38kt US Gulf to Cont Worldscale M1": {
+    "csv_file": "TC14_FFA_38kt_US_Gulf_to_Cont_Worldscale_M1.csv",
+    "description": "TC14 Forward Freight Agreement. 38,000mt CPP/UNL/diesel. US Gulf to Continent. Houston to Amsterdam.",
+    "unit": "Worldscale points",
+    "price_type": "Last Price",
+    "num_rows": 823
+  },
+  "TC2 FFA 37kt Continent to USAC Worldscale M1": {
+    "csv_file": "TC2_FFA_37kt_Continent_to_USAC_Worldscale_M1.csv",
+    "description": "TC2 Forward Freight Agreement. 37,000mt CPP/UNL. Continent to US Atlantic coast. Rotterdam to New York.",
+    "unit": "Worldscale points",
+    "price_type": "Last Price",
+    "num_rows": 850
+  },
+  "TD20 FFA 130kt West Africa to Continent M0": {
+    "csv_file": "TD20_FFA_130kt_West_Africa_to_Continent_M0.csv",
+    "description": "TD20 FFA swaps, 130,000 mt, West Africa to Continent. Prices are quoted in USD/metric tonne.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 791
+  },
+  "TD22 FFA 270kt US Gulf to China USD/MT M0": {
+    "csv_file": "TD22_FFA_270kt_US_Gulf_to_China_USDMT_M0.csv",
+    "description": "TD22 Forward Freight Agreement. 270,000mt. US Gulf Coast- China. Galveston to Ningbo. Tenors are quoted in USD/Ton.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 454
+  },
+  "TD25 FFA 70kt US Gulf to Mediterranean USD/MT M0": {
+    "csv_file": "TD25_FFA_70kt_US_Gulf_to_Mediterranean_USDMT_M0.csv",
+    "description": "TD25 Forward Freight Agreement. 70,000mt. Crude Corpus Christi-Beaumont / A-R-A (Houston to Rotterdam). Tenors are quoted in USD/Ton.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 447
+  },
+  "TD3C FFA 270kt Middle East Gulf to China USD/MT M0": {
+    "csv_file": "TD3C_FFA_270kt_Middle_East_Gulf_to_China_USDMT_M0.csv",
+    "description": "TD3C Forward Freight Agreement. 270,000mt. Middle East Gulf to China. Ras Tanura to Ningbo. Prices are quoted in USD/ton.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 2458
+  },
+  "TD7 FFA 80kt North Sea to Continent USD/MT M1": {
+    "csv_file": "TD7_FFA_80kt_North_Sea_to_Continent_USDMT_M1.csv",
+    "description": "TD7 Forward Freight Agreement. 80,000mt. North Sea to Continent. Sullom Voe to Wilhelmshaven. Tenors are quoted in USD/Ton.",
+    "unit": "USD/metric tonne",
+    "price_type": "Last Price",
+    "num_rows": 3088
+  },
+  "TSFR1M Index": {
+    "csv_file": "TSFR1M_Index.csv",
+    "description": "CME Term SOFR 1 Month rate.",
+    "unit": "%",
+    "price_type": "Last Price",
+    "num_rows": 1932
+  },
+  "TSFR3M Index": {
+    "csv_file": "TSFR3M_Index.csv",
+    "description": "CME Term SOFR 3 Month rate.",
+    "unit": "%",
+    "price_type": "Last Price",
+    "num_rows": 1932
+  },
+  "TTFG1MON SONA Index": {
+    "csv_file": "TTFG1MON_SONA_Index.csv",
+    "description": "Physical Forward Prices for natural gas delivered to Virtual Trading Point Netherlands Title Transfer Facility (TTF). The Title Transfer Facility, more commonly known as TTF, is a virtual trading point for natural gas in the Netherlands. This trading point provides facility for a number of traders in Netherlands to trade futures, physical and exchange trades. Set up by Gasunie in 2003, it is almost identical to the National Balancing Point (NBP) in the United Kingdom and allows gas to be traded within the Dutch Gas network. Netherlands TTF Natural Gas Forward Month 1",
+    "unit": "EUR/MWh",
+    "price_type": "Last Price",
+    "num_rows": 248
+  },
+  "TZT1 Comdty": {
+    "csv_file": "TZT1_Comdty.csv",
+    "description": "ICE Endex Dutch TTF Natural Gas Futures Contract Securities moved from ICE Exchange on 10/07/13",
+    "unit": "EUR/MWh",
+    "price_type": "Last Price",
+    "num_rows": 5438
+  },
+  "US Gulf Coast Jet Fuel 54 Grade Swap M1": {
+    "csv_file": "US_Gulf_Coast_Jet_Fuel_54_Grade_Swap_M1.csv",
+    "description": "US Gulf Coast Jet Fuel 54 Swap Contract (1st month)",
+    "unit": "USd/gal.",
+    "price_type": "Last Price",
+    "num_rows": 1950
+  },
+  "US Gulf Coast Jet Fuel 54 Prompt Spot": {
+    "csv_file": "US_Gulf_Coast_Jet_Fuel_54_Prompt_Spot.csv",
+    "description": "US Gulf Coast Jet Fuel 54 Spot Price",
+    "unit": "USd/gal.",
+    "price_type": "Last Price",
+    "num_rows": 8542
+  },
+  "US0003M Index": {
+    "csv_file": "US0003M_Index.csv",
+    "description": "3 Month USD LIBOR (London Interbank Offered Rate)",
+    "unit": "%",
+    "price_type": "Last Price",
+    "num_rows": 8620
+  },
+  "USDARS BGN Curncy": {
+    "csv_file": "USDARS_BGN_Curncy.csv",
+    "description": "US Dollar / Argentine Peso spot exchange rate (BGN pricing source).",
+    "unit": "ARS/USD",
+    "price_type": "Last Price",
+    "num_rows": 6490
+  },
+  "USDBRL Curncy": {
+    "csv_file": "USDBRL_Curncy.csv",
+    "description": "US Dollar / Brazilian Real spot exchange rate",
+    "unit": "BRL/USD",
+    "price_type": "Last Price",
+    "num_rows": 8830
+  },
+  "USDBRL REGN Curncy": {
+    "csv_file": "USDBRL_REGN_Curncy.csv",
+    "description": "US Dollar / Brazilian Real spot exchange rate (REGN pricing source).",
+    "unit": "BRL/USD",
+    "price_type": "Last Price",
+    "num_rows": 6596
+  },
+  "USDCAD BGN Curncy": {
+    "csv_file": "USDCAD_BGN_Curncy.csv",
+    "description": "US Dollar / Canadian Dollar spot exchange rate (BGN pricing source).",
+    "unit": "CAD/USD",
+    "price_type": "Last Price",
+    "num_rows": 6785
+  },
+  "USDCNH BGN Curncy": {
+    "csv_file": "USDCNH_BGN_Curncy.csv",
+    "description": "US Dollar / Offshore Chinese Renminbi spot exchange rate (BGN pricing source).",
+    "unit": "CNH/USD",
+    "price_type": "Last Price",
+    "num_rows": 4196
+  },
+  "USDCNY Curncy": {
+    "csv_file": "USDCNY_Curncy.csv",
+    "description": "USDCNY Currency rate",
+    "unit": "CNY/USD",
+    "price_type": "Last Price",
+    "num_rows": 9125
+  },
+  "USDMYR REGN Curncy": {
+    "csv_file": "USDMYR_REGN_Curncy.csv",
+    "description": "US Dollar / Malaysian Ringgit spot exchange rate (REGN pricing source).",
+    "unit": "MYR/USD",
+    "price_type": "Last Price",
+    "num_rows": 6566
+  },
+  "W 1 COMB Comdty": {
+    "csv_file": "W_1_COMB_Comdty.csv",
+    "description": "Generic 1st CBOT Chicago SRW Wheat future (COMB = combined electronic + pit). Contract of 5,000 bushels.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6585
+  },
+  "W 1 Comdty": {
+    "csv_file": "W_1_Comdty.csv",
+    "description": "Generic 1st CBOT Chicago SRW (Soft Red Winter) Wheat future. Contract of 5,000 bushels. Global wheat benchmark.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 9117
+  },
+  "W 2 COMB Comdty": {
+    "csv_file": "W_2_COMB_Comdty.csv",
+    "description": "Generic 2nd CBOT Chicago SRW Wheat future (COMB). Contract of 5,000 bushels.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 6584
+  },
+  "XA1 Comdty": {
+    "csv_file": "XA1_Comdty.csv",
+    "description": "Generic 1st ICE API2 Rotterdam Coal (CIF ARA) future. Contract of 1,000 metric tonnes.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 5210
+  },
+  "XB1 COMB Comdty": {
+    "csv_file": "XB1_COMB_Comdty.csv",
+    "description": "Generic 1st NYMEX RBOB Gasoline future (COMB). Contract of 42,000 gallons.",
+    "unit": "USd/gal.",
+    "price_type": "Last Price",
+    "num_rows": 5298
+  },
+  "XB1 Comdty": {
+    "csv_file": "XB1_Comdty.csv",
+    "description": "Generic 1st NYMEX RBOB Gasoline future. Contract of 42,000 gallons.",
+    "unit": "USd/gal.",
+    "price_type": "Last Price",
+    "num_rows": 5263
+  },
+  "TD3C FFA WS M0 Index": {
+    "csv_file": "TD3C_FFA_WS_M0_Index.csv",
+    "description": "TD3C Forward Freight Agreement. 270,000mt. Middle East Gulf to China. Ras Tanura to Ningbo. Prices are quoted Worldscale.",
+    "unit": "Worldscale points",
+    "price_type": "Last Price",
+    "num_rows": 2157
+  },
+  "TD3C FFA WS M1 Index": {
+    "csv_file": "TD3C_FFA_WS_M1_Index.csv",
+    "description": "TD3C Forward Freight Agreement. 270,000mt. Middle East Gulf to China. Ras Tanura to Ningbo. Prices are quoted Worldscale. Second tenor (M1).",
+    "unit": "Worldscale points",
+    "price_type": "Last Price",
+    "num_rows": 2015
+  },
+  "TD22 FFA USD/MT M1 Index": {
+    "csv_file": "TD22_FFA_USDMT_M1_Index.csv",
+    "description": "TD22 Forward Freight Agreement. 270,000mt. US Gulf Coast-China. Galveston to Ningbo. Second tenor (M1). Tenors are quoted in USD/Ton. KNOWN BAD PRINT: 2025-01-02/2025-01-03 both show 707.41 vs ~26-28 the surrounding days; kept as pulled, not cleaned.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 483
+  },
+  "TD20 FFA M1 Index": {
+    "csv_file": "TD20_FFA_M1_Index.csv",
+    "description": "TD20 FFA swaps, 130,000mt, West Africa to Continent. Second tenor (M1). Unit inferred as USD/MT to match the existing TD20 M0 catalog entry; not stated on the source pull.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 856
+  },
+  "TD25 FFA USD/MT M1 Index": {
+    "csv_file": "TD25_FFA_USDMT_M1_Index.csv",
+    "description": "TD25 Forward Freight Agreement. 70,000mt. Corpus Christi-Beaumont / ARA. Second tenor (M1). Tenors are quoted in USD/Ton.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 489
+  },
+  "Pmax Santos to N China Index": {
+    "csv_file": "Pmax_Santos_to_N_China_Index.csv",
+    "description": "Baltic Panamax freight, Santos to North China grain route. Candidate substitute/proxy for P8 (Santos-Qingdao); overlap with P8 not yet cross-checked by compute().",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 3227
+  },
+  "USD-CNY X-RATE Curncy": {
+    "csv_file": "USD-CNY_X-RATE_Curncy.csv",
+    "description": "US Dollar / Chinese Yuan cross rate. Longer and more current than the existing USDCNY Curncy entry; candidate to replace the USDCNH proxy currently used by oilseed_crush.",
+    "unit": "CNY/USD",
+    "price_type": "Last Price",
+    "num_rows": 9108
+  },
+  "GBP-USD X-RATE Curncy": {
+    "csv_file": "GBP-USD_X-RATE_Curncy.csv",
+    "description": "British Pound / US Dollar cross rate. Unblocks NBP-TTF and London-NY cocoa arb calculations that previously had no GBPUSD series.",
+    "unit": "USD/GBP",
+    "price_type": "Last Price",
+    "num_rows": 9392
+  },
+  "USGC Jet vs NYMEX WTI Crck M1 Index": {
+    "csv_file": "USGC_Jet_vs_NYMEX_WTI_Crck_M1_Index.csv",
+    "description": "Crack spread for US Gulf Coast 54-grade jet fuel versus NYMEX WTI crude oil futures (1st month).",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 1692
+  },
+  "Chicago Ethanol S Sep26 Comdty": {
+    "csv_file": "Chicago_Ethanol_S_Sep26_Comdty.csv",
+    "description": "CBOT Denatured Fuel Ethanol, single Sep-2026 contract (not a continuous generic). Per CLAUDE.md risk #4, single-contract series are not used in v1; logged for reference only, not a substitute for the now-stale DL1 COMB Comdty.",
+    "unit": "USD/gal",
+    "price_type": "Last Price",
+    "num_rows": 314
+  },
+  "Soy FOB Basis Paranagua M1 Index": {
+    "csv_file": "Soy_FOB_Basis_Paranagua_M1_Index.csv",
+    "description": "Soybeans FOB Paranagua port basis for physical deliveries, 1st tenor. Candidate to replace the fob_premium_usd_t ASSUMPTION in oilseed_crush.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 1715
+  },
+  "WTI Houston vs Cushing Index": {
+    "csv_file": "WTI_Houston_vs_Cushing_Index.csv",
+    "description": "WTI Houston (MEH) minus WTI Cushing differential. Candidate to replace the cushing_houston_diff ASSUMPTION in crude_flows.",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 2417
+  },
+  "KLIB3M": {
+    "csv_file": "KLIB3M.csv",
+    "description": "3-month Kuala Lumpur Interbank Offered Rate (KLIBOR). Candidate to replace the MYR financing_rate_override ASSUMPTION in carry_monitor's palm pair.",
+    "unit": "%",
+    "price_type": "Last Price",
+    "num_rows": 8817
+  },
+  "CEPEA ESALQ Ethanol Hydrous Fuel Delivered Paulinia(SP) Daily BVM&F BRL": {
+    "csv_file": "CEPEA_ESALQ_Ethanol_Hydrous_Fuel_Delivered_PauliniaSP_Daily_BVM&F_BRL.csv",
+    "description": "Brazil hydrous ethanol, delivered Paulinia (SP), CEPEA/ESALQ daily assessment. Unit inferred as BRL/m3 from typical quotation convention; not stated on the source pull.",
+    "unit": "BRL/m3",
+    "price_type": "Last Price",
+    "num_rows": 4094
+  },
+  "SCO1 Comdty": {
+    "csv_file": "SCO1_Comdty.csv",
+    "description": "Generic 1st SGX iron ore future, continuous history back to 2013. Diverges materially from the existing 'SGX IODEX (61%) Iron Ore Futures' entry on 931 of 937 overlapping dates (not the same series/methodology); logged separately, not a splice.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 3478
+  },
+  "NG2 Comdty": {
+    "csv_file": "NG2_Comdty.csv",
+    "description": "Generic 2nd NYMEX Henry Hub Natural Gas future.",
+    "unit": "USD/MMBtu",
+    "price_type": "Last Price",
+    "num_rows": 9100
+  },
+  "TZT2 Comdty": {
+    "csv_file": "TZT2_Comdty.csv",
+    "description": "Generic 2nd ICE Endex Dutch TTF Natural Gas future.",
+    "unit": "EUR/MWh",
+    "price_type": "Last Price",
+    "num_rows": 5454
+  },
+  "CL3 Comdty": {
+    "csv_file": "CL3_Comdty.csv",
+    "description": "Generic 3rd NYMEX WTI Crude Oil future.",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 9103
+  },
+  "CO5 Comdty": {
+    "csv_file": "CO5_Comdty.csv",
+    "description": "Generic 5th ICE Brent Crude Oil future.",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 9239
+  },
+  "CL4 Comdty": {
+    "csv_file": "CL4_Comdty.csv",
+    "description": "Generic 4th NYMEX WTI Crude Oil future.",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 9103
+  },
+  "CL5 Comdty": {
+    "csv_file": "CL5_Comdty.csv",
+    "description": "Generic 5th NYMEX WTI Crude Oil future.",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 9102
+  },
+  "CL12 Comdty": {
+    "csv_file": "CL12_Comdty.csv",
+    "description": "Generic 12th NYMEX WTI Crude Oil future.",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 9102
+  },
+  "CO12 Comdty": {
+    "csv_file": "CO12_Comdty.csv",
+    "description": "Generic 12th ICE Brent Crude Oil future.",
+    "unit": "USD/bbl",
+    "price_type": "Last Price",
+    "num_rows": 8320
+  },
+  "HO2 Comdty": {
+    "csv_file": "HO2_Comdty.csv",
+    "description": "Generic 2nd NYMEX ULSD / NY Harbor Heating Oil future.",
+    "unit": "USd/gal",
+    "price_type": "Last Price",
+    "num_rows": 9095
+  },
+  "XB2 Comdty": {
+    "csv_file": "XB2_Comdty.csv",
+    "description": "Generic 2nd NYMEX RBOB Gasoline future.",
+    "unit": "USd/gal",
+    "price_type": "Last Price",
+    "num_rows": 5300
+  },
+  "QS2 Comdty": {
+    "csv_file": "QS2_Comdty.csv",
+    "description": "Generic 2nd ICE Gasoil (Low Sulphur Gasoil) future.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 9230
+  },
+  "C 3 Comdty": {
+    "csv_file": "C_3_Comdty.csv",
+    "description": "Generic 3rd CBOT Corn future.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 9113
+  },
+  "W 3 Comdty": {
+    "csv_file": "W_3_Comdty.csv",
+    "description": "Generic 3rd CBOT Chicago SRW Wheat future.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 9114
+  },
+  "KW3 Comdty": {
+    "csv_file": "KW3_Comdty.csv",
+    "description": "Generic 3rd KC HRW (Hard Red Winter) Wheat future, CBOT/CME.",
+    "unit": "USc/bu",
+    "price_type": "Last Price",
+    "num_rows": 9103
+  },
+  "KC3 Comdty": {
+    "csv_file": "KC3_Comdty.csv",
+    "description": "Generic 3rd ICE US Coffee 'C' future (Arabica).",
+    "unit": "USc/lb",
+    "price_type": "Last Price",
+    "num_rows": 9160
+  },
+  "DF3 Comdty": {
+    "csv_file": "DF3_Comdty.csv",
+    "description": "Generic 3rd ICE Robusta Coffee future.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 4819
+  },
+  "Singapore VLSFO Index": {
+    "csv_file": "Singapore_VLSFO_Index.csv",
+    "description": "VLSFO Bunker Singapore, pulled fresh with history starting 2019-10-04 -- the date of the unexplained jump flagged in the existing GX Very Low Sulphur Fuel Oil... series in Phase 0. Values on the 2019-10-04 overlap are close but not identical (532 vs 537.5), so this is kept as a separate ticker rather than spliced into GX. Candidate primary VLSFO source for crude_flows/products_arb once cross-checked.",
+    "unit": "USD/MT",
+    "price_type": "Last Price",
+    "num_rows": 1821
+  },
+  "NL TTF Nat Gas Month 1 Index": {
+    "csv_file": "NL_TTF_Nat_Gas_Month_1_Index.csv",
+    "description": "Netherlands TTF Natural Gas, forward month 1. Despite the similar name, this diverges from the existing TTFG1MON SONA Index on all 247 overlapping dates (up to ~4%); it is a different instrument, not a refresh, and TTFG1MON SONA Index is left untouched.",
+    "unit": "EUR/MWh",
+    "price_type": "Last Price",
+    "num_rows": 4488
+  }
+}

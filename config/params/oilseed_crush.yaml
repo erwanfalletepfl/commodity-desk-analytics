@@ -1,0 +1,14 @@
+# Defaults for oilseed_crush (validated by OilseedCrushParams). ⚠ = assumption.
+snapshot_metric: cn_crush_usd_t
+premium_source: paranagua_basis   # Soy FOB Basis Paranagua M1 Index
+fob_premium_usd_t: 0.0            # ⚠ used only when premium_source = parameter
+freight_source: pmax_santos_n_china
+use_freight_fallback: false
+freight_fallback_usd_t: 45.0      # ⚠
+meal_yield_cn: 0.785              # ⚠
+oil_yield_cn: 0.185               # ⚠
+tariff_pct: 3.0                   # ⚠ MFN, Brazil origin
+vat_pct: 9.0
+processing_cost_cny_t: 150.0      # ⚠
+buy_window_threshold_usd_t: 0.0
+buy_window_min_days: 10

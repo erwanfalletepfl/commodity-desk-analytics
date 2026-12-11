@@ -1,0 +1,6 @@
+# Defaults for vegoil_energy (validated by VegoilEnergyParams). ⚠ = assumption.
+snapshot_metric: pogo
+soyoil_lb_per_gal: 7.5
+ethanol_gal_per_bu: 2.8     # ⚠
+ddgs_credit_usd_bu: 0.0     # ⚠
+ng_mmbtu_per_bu: 0.07       # ⚠

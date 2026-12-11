@@ -1,0 +1,4 @@
+# Global app settings.
+# asia_lag_days: shift DCE/Bursa closes by N business days before any calculation, to line
+# them up with the previous US/EU close. 0 = same-date matching (CLAUDE.md §4 default).
+asia_lag_days: 0

@@ -1,0 +1,27 @@
+# Listed contract months and APPROXIMATE last-trading-day rule per commodity.
+# Used by cdesk.core.curves to infer which contract the generic N-th future points to on a
+# given date (monthly granularity is sufficient for tenor gaps and roll annotations).
+#
+# Rule: a contract (year Y, month M) last trades on day `day` of calendar month
+# M + `month_offset` (clamped to the month end). The generic 1st future is the earliest
+# contract whose last trading day is on or after the date. Real rules use business days and
+# holidays; the approximation is at most a few days off, which does not change the month gap.
+# Month letters: F G H J K M N Q U V X Z = Jan..Dec.
+
+corn:        {months: HKNUZ,        month_offset: 0,  day: 14, note: "CBOT: business day before the 15th"}
+srw_wheat:   {months: HKNUZ,        month_offset: 0,  day: 14, note: "CBOT: business day before the 15th"}
+hrw_wheat:   {months: HKNUZ,        month_offset: 0,  day: 14, note: "KC HRW: business day before the 15th"}
+soybeans:    {months: FHKNQUX,      month_offset: 0,  day: 14, note: "CBOT: business day before the 15th"}
+sugar11:     {months: HKNV,         month_offset: -1, day: 31, note: "ICE #11: last business day of the month before delivery"}
+white_sugar: {months: HKQVZ,        month_offset: -1, day: 15, note: "ICE London #5: 16 calendar days before the delivery month"}
+cotton:      {months: HKNVZ,        month_offset: 0,  day: 8,  note: "ICE cotton: 17 business days before month end"}
+arabica:     {months: HKNUZ,        month_offset: 0,  day: 19, note: "ICE KC: ~8 business days before month end"}
+robusta:     {months: FHKNUX,       month_offset: 0,  day: 25, note: "ICE robusta: ~4 business days before month end"}
+palm:        {months: FGHJKMNQUVXZ, month_offset: 0,  day: 15, note: "Bursa FCPO: 15th of the delivery month"}
+brent:       {months: FGHJKMNQUVXZ, month_offset: -2, day: 31, note: "ICE Brent: last business day of the 2nd month before delivery"}
+wti:         {months: FGHJKMNQUVXZ, month_offset: -1, day: 20, note: "NYMEX CL: ~3 business days before the 25th of the prior month"}
+heating_oil: {months: FGHJKMNQUVXZ, month_offset: -1, day: 31, note: "NYMEX HO: last business day of the prior month"}
+rbob:        {months: FGHJKMNQUVXZ, month_offset: -1, day: 31, note: "NYMEX RB: last business day of the prior month"}
+gasoil:      {months: FGHJKMNQUVXZ, month_offset: 0,  day: 12, note: "ICE gasoil: 2 business days before the 14th"}
+henry_hub:   {months: FGHJKMNQUVXZ, month_offset: -1, day: 26, note: "NYMEX NG: 3 business days before the 1st of delivery"}
+ttf:         {months: FGHJKMNQUVXZ, month_offset: -1, day: 27, note: "ICE Endex TTF: 2 business days before delivery month"}

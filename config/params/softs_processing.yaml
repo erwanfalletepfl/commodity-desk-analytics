@@ -1,0 +1,7 @@
+# Defaults for softs_processing (validated by SoftsProcessingParams). ⚠ = assumption.
+snapshot_metric: refining_margin
+refining_cost_usd_t: 110.0      # ⚠
+atr_kg_per_t_sugar: 1049.5      # ⚠ CONSECANA-SP (VHP sugar)
+atr_kg_per_m3_hydrous: 1691.3   # ⚠ CONSECANA-SP (hydrous ethanol)
+ethanol_tax_share_pct: 0.0      # ⚠ 0 = CEPEA price used as quoted
+sugar_fobbing_usd_t: 0.0        # ⚠ 0 = gross parity

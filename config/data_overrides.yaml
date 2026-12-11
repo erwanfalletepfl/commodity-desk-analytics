@@ -1,0 +1,29 @@
+# Per-ticker data corrections applied by the loader (cdesk.data.overrides).
+# Every entry is shown as a warning on each page that uses the ticker. Nothing else is
+# ever corrected silently. Keys: valid_from, valid_to, exclude_dates, allow_nonpositive,
+# reason (required). Decisions below come from the Phase 0 coverage report.
+
+CL1 Comdty:
+  allow_nonpositive: true
+  reason: "2020-04-20 settlement of -37.63 USD/bbl was a real print, not a data error"
+
+CL1 COMB Comdty:
+  allow_nonpositive: true
+  reason: "2020-04-20 settlement of -37.63 USD/bbl was a real print, not a data error"
+
+P8 FFA 66kt Santos to Qingdao M0:
+  valid_from: 2021-11-18
+  exclude_dates: [2022-04-30]
+  reason: "prints before 2021-11-18 are USD/day (time-charter), not USD/MT; 2022-04-30 is a 0 print"
+
+TD22 FFA USD/MT M1 Index:
+  exclude_dates: [2025-01-02, 2025-01-03]
+  reason: "707.41 USD/t vs ~26-28 on surrounding days: bad print in the 2026-09-29 pull"
+
+MO1 Comdty:
+  valid_from: 2008-04-01
+  reason: "EUA Phase I (to Dec-2007 expiry) collapsed to EUR 0.01; Phase II starts 2008-04"
+
+USDBRL Curncy:
+  valid_from: 1994-07-01
+  reason: "pre-July-1994 prints are pre-Real currencies (Cruzeiro Real), not BRL"
